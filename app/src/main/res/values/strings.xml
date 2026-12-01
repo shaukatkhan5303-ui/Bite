@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Bite</string>
+    <string name="hero_badge">EXPRESS QR MENU</string>
+    <string name="hero_title">Scan, Bite &amp; Go</string>
+    <string name="hero_subtitle">Every fast-food item gets its own instant order QR code.</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_qr_studio">QR Sheet</string>
+    <string name="nav_scan">Scan QR</string>
+    <string name="nav_order">Order</string>
+    <string name="nav_shopkeeper">Shop</string>
+    <string name="search_menu_placeholder">Search burgers, fries, SKU…</string>
+    <string name="add_custom_item">New Item</string>
+    <string name="view_qr_code">View QR</string>
+    <string name="quick_add">Add</string>
+    <string name="share_qr_card">Share QR Card</string>
+    <string name="copy_order_link">Copy Link</string>
+    <string name="test_scan_order">Test Scan to Order</string>
+    <string name="place_order_cta">Place Express Order</string>
+    <string name="camera_permission_title">Camera Ready for QR Ordering</string>
+    <string name="camera_permission_body">Allow camera access to scan any Bite menu item code and add it straight to your order.</string>
+    <string name="grant_camera_permission">Enable Camera Scanner</string>
+    <string name="scan_from_gallery">Scan QR from Photo</string>
+    <string name="empty_cart_title">Your Tray is Empty</string>
+    <string name="empty_cart_subtitle">Scan any item QR code or tap + Add from the menu to start an express order.</string>
+    <string name="menu_options_desc">Menu options</string>
+    <string name="menu_option_account">Shopkeeper Account</string>
+    <string name="menu_option_shop_console">Shopkeeper Console</string>
+    <string name="menu_option_qr_sheet">Cart QR Sheet</string>
+    <string name="menu_option_scan_qr">Scan QR Code</string>
+    <string name="shopkeeper_account_title">Shopkeeper Account</string>
+    <string name="shopkeeper_account_subtitle">Add your shop identity, contact number, registration ID, and profile photo.</string>
+</resources>

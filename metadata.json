@@ -1,0 +1,6 @@
+{
+  "name": "Bite",
+  "description": "Fast food menu QR code generator and express ordering app with a unique QR code for every menu item.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
